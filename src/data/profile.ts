@@ -74,19 +74,23 @@ export const projects: Project[] = [
     ],
     stack: ["React", "Vite", "Node.js", "Express", "MySQL", "Gemini API", "JWT"],
     github: "https://github.com/Tagashk/ai-powered-forum-use",
+    demo: "https://www.tagash.com",
   },
   {
     title: "CINESTREAM",
     description:
-      "A Netflix-style streaming interface that loads real movie and TV data from the TMDB API: a random featured banner, eight scrollable category rows and hover cards with genres.",
-    stack: ["React", "Vite", "Axios", "Swiper", "TMDB API"],
+      "An AI-powered, Netflix-style movie app. Its “Ask AI” finder lets you describe a mood and Google Gemini picks titles, shown with real posters, ratings and reasons from TMDB. Includes a featured banner, eight category rows and an Express backend that keeps the AI key secure.",
+    stack: ["React", "Vite", "Node.js", "Express", "Gemini API", "TMDB API"],
     image: "/projects/cinestream.jpg",
+    github: "https://github.com/Tagashk/cinestream-ai-movie-app",
   },
   {
     title: "AI Chat Assistant",
     description:
-      "A chat app where users talk with Google Gemini. Each conversation is saved in MySQL and the assistant’s replies render as formatted Markdown.",
+      "A ChatGPT-style chat app powered by Google Gemini. Each visitor gets a private conversation saved in MySQL, answers render as Markdown with highlighted code, and rate limiting protects the API key.",
     stack: ["React", "Node.js", "Express", "MySQL", "Gemini API"],
+    image: "/projects/ai-chat.jpg",
+    github: "https://github.com/Tagashk/ai-chat-assistant",
   },
 ];
 
