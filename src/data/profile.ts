@@ -90,7 +90,7 @@ export const projects: Project[] = [
     description:
       "A ChatGPT-style chat app powered by Google Gemini. Each visitor gets a private conversation saved in MySQL, answers render as Markdown with highlighted code, and rate limiting protects the API key.",
     stack: ["React", "Node.js", "Express", "MySQL", "Gemini API"],
-    image: "/projects/ai-chat.jpg",
+    image: "/projects/ai-chat-2.jpg",
     github: "https://github.com/Tagashk/ai-chat-assistant",
     demo: "https://chat.tagashk.de",
   },
