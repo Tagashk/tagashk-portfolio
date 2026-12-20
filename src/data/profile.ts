@@ -79,10 +79,11 @@ export const projects: Project[] = [
   {
     title: "CINESTREAM",
     description:
-      "An AI-powered, Netflix-style movie app. Its “Ask AI” finder lets you describe a mood and Google Gemini picks titles, shown with real posters, ratings and reasons from TMDB. Includes a featured banner, eight category rows and an Express backend that keeps the AI key secure.",
+      "An AI-powered, Netflix-style movie app. Its “Ask AI” finder lets you describe a mood and Google Gemini picks titles, shown with real posters, ratings and reasons from TMDB. Includes a featured banner, eight category rows and an Express backend that keeps the API keys secure.",
     stack: ["React", "Vite", "Node.js", "Express", "Gemini API", "TMDB API"],
     image: "/projects/cinestream.jpg",
     github: "https://github.com/Tagashk/cinestream-ai-movie-app",
+    demo: "https://movies.tagashk.de",
   },
   {
     title: "AI Chat Assistant",
@@ -91,6 +92,7 @@ export const projects: Project[] = [
     stack: ["React", "Node.js", "Express", "MySQL", "Gemini API"],
     image: "/projects/ai-chat.jpg",
     github: "https://github.com/Tagashk/ai-chat-assistant",
+    demo: "https://chat.tagashk.de",
   },
 ];
 
