@@ -81,7 +81,7 @@ export const projects: Project[] = [
     description:
       "An AI-powered, Netflix-style movie app. Its “Ask AI” finder lets you describe a mood and Google Gemini picks titles, shown with real posters, ratings and reasons from TMDB. Includes a featured banner, eight category rows and an Express backend that keeps the API keys secure.",
     stack: ["React", "Vite", "Node.js", "Express", "Gemini API", "TMDB API"],
-    image: "/projects/cinestream.jpg",
+    image: "/projects/cinestream-2.jpg",
     github: "https://github.com/Tagashk/cinestream-ai-movie-app",
     demo: "https://movies.tagashk.de",
   },
