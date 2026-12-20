@@ -73,6 +73,7 @@ export const projects: Project[] = [
       "MySQL database",
     ],
     stack: ["React", "Vite", "Node.js", "Express", "MySQL", "Gemini API", "JWT"],
+    image: "/projects/forum.jpg",
     github: "https://github.com/Tagashk/ai-powered-forum-use",
     demo: "https://www.tagash.com",
   },
