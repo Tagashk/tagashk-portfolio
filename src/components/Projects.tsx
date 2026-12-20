@@ -77,10 +77,10 @@ function ForumPreview() {
   );
 }
 
-function Preview({ project }: { project: Project }) {
+function Preview({ project, fill = false }: { project: Project; fill?: boolean }) {
   if (project.image) {
     return (
-      <div className="aspect-video overflow-hidden rounded-xl border border-line">
+      <div className={`aspect-video overflow-hidden rounded-xl border border-line ${fill ? "lg:aspect-auto lg:h-full" : ""}`}>
         <Image
           src={project.image}
           alt={`Screenshot of ${project.title}`}
@@ -109,7 +109,7 @@ export default function Projects() {
           <article className="group relative overflow-hidden rounded-3xl border border-accent/30 bg-surface p-6 shadow-2xl shadow-accent/10 backdrop-blur sm:p-8">
             <div aria-hidden="true" className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-cyan to-transparent" />
             <div className="grid gap-8 lg:grid-cols-2">
-              {featured.image ? <Preview project={featured} /> : <ForumPreview />}
+              {featured.image ? <Preview project={featured} fill /> : <ForumPreview />}
               <div className="flex flex-col">
                 <p className="text-xs font-semibold uppercase tracking-[0.2em] text-cyan">Main project</p>
                 <h3 className="mt-2 text-2xl font-bold text-foreground sm:text-3xl">{featured.title}</h3>
