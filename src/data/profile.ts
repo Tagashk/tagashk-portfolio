@@ -28,6 +28,22 @@ export const profile = {
   ],
 };
 
+// The page sections, used by the top menu and the footer's quick links.
+export const sections = [
+  { id: "home", label: "Home" },
+  { id: "about", label: "About" },
+  { id: "skills", label: "Skills" },
+  { id: "projects", label: "Projects" },
+  { id: "experience", label: "Experience" },
+  { id: "contact", label: "Contact" },
+];
+
+// Shown in the footer under your name.
+export const footer = {
+  title: "Full Stack AI Developer",
+  tagline: "Building modern applications and intelligent digital solutions.",
+};
+
 // `icon` picks the icon shown on the card (see components/Skills.tsx).
 export const skills = [
   { name: "HTML", icon: "html", note: "Semantic, accessible markup" },
