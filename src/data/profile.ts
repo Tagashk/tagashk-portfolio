@@ -45,22 +45,40 @@ export const footer = {
 };
 
 // `icon` picks the icon shown on the card (see components/Skills.tsx).
-export const skills = [
-  { name: "HTML", icon: "html", note: "Semantic, accessible markup" },
-  { name: "CSS", icon: "css", note: "Responsive layouts, Tailwind" },
-  { name: "JavaScript", icon: "js", note: "ES2020+, async, DOM" },
-  { name: "React", icon: "react", note: "Hooks, routing, state" },
-  { name: "Node.js", icon: "node", note: "Server-side JavaScript" },
-  { name: "Express.js", icon: "express", note: "REST APIs, middleware" },
-  { name: "MySQL", icon: "mysql", note: "Schema design, SQL queries" },
-  { name: "Git", icon: "git", note: "Branching, version control" },
-  { name: "GitHub", icon: "github", note: "Repos, pull requests" },
-  { name: "REST APIs", icon: "api", note: "Design and integration" },
-  { name: "JWT Authentication", icon: "jwt", note: "Secure login, protected routes" },
-  { name: "Gemini AI", icon: "ai", note: "Chatbots, AI-assisted features" },
+// Skills grouped by area. `icon` picks the card's icon (see components/Skills.tsx).
+// Only list what you have really used and can talk about in an interview.
+export const skillGroups = [
+  {
+    title: "Frontend",
+    icon: "frontend",
+    note: "Responsive, accessible interfaces for the web.",
+    skills: ["HTML", "CSS", "JavaScript", "React", "Next.js", "TypeScript", "Tailwind CSS", "Bootstrap", "Vite"],
+  },
+  {
+    title: "Backend",
+    icon: "backend",
+    note: "APIs, authentication and server logic.",
+    skills: ["Node.js", "Express.js", "REST APIs", "JWT Authentication", "Rate limiting"],
+  },
+  {
+    title: "Database",
+    icon: "database",
+    note: "Designing and querying application data.",
+    skills: ["MySQL", "Schema design", "SQL queries"],
+  },
+  {
+    title: "AI Integration",
+    icon: "ai",
+    note: "Adding AI features to full-stack apps.",
+    skills: ["Google Gemini API", "AI chat assistants", "AI recommendations", "Prompt design"],
+  },
+  {
+    title: "Tools & Deployment",
+    icon: "tools",
+    note: "Version control, editing and putting apps online.",
+    skills: ["Git", "GitHub", "VS Code", "Hostinger"],
+  },
 ] as const;
-
-export const alsoWorkingWith = ["TypeScript", "Next.js", "Tailwind CSS", "Bootstrap", "Vite", "VS Code"];
 
 export type Project = {
   title: string;

@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { Send } from "lucide-react";
+import { ChevronDown, Send } from "lucide-react";
 import { profile } from "@/data/profile";
 
 const field =
@@ -13,14 +13,19 @@ const WEB3FORMS_ACCESS_KEY = "b12f0043-8cbf-4a4a-b98b-1050c110815b";
 
 type Status = "idle" | "sending" | "sent" | "error";
 
+// Shown in the Subject dropdown; the choice is put at the start of the email subject.
+const subjects = ["Job opportunity", "Freelance project", "Question", "Other"];
+
 export default function ContactForm() {
   const [status, setStatus] = useState<Status>("idle");
+  const [topicChosen, setTopicChosen] = useState(false);
 
   async function handleSubmit(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault();
     const form = event.currentTarget;
     const data = new FormData(form);
     const name = String(data.get("name")).trim();
+    const topic = String(data.get("topic"));
     setStatus("sending");
     try {
       const response = await fetch("https://api.web3forms.com/submit", {
@@ -28,9 +33,10 @@ export default function ContactForm() {
         headers: { "Content-Type": "application/json", Accept: "application/json" },
         body: JSON.stringify({
           access_key: WEB3FORMS_ACCESS_KEY,
-          subject: `Portfolio message from ${name}`,
+          subject: `[${topic}] Portfolio message from ${name}`,
           from_name: "tagashk.de portfolio",
           name,
+          topic,
           email: String(data.get("email")).trim(),
           message: String(data.get("message")).trim(),
           botcheck: data.get("botcheck") ? true : "",
@@ -39,6 +45,7 @@ export default function ContactForm() {
       const result = await response.json();
       if (!result.success) throw new Error(result.message);
       form.reset();
+      setTopicChosen(false);
       setStatus("sent");
     } catch {
       setStatus("error");
@@ -57,6 +64,28 @@ export default function ContactForm() {
           <input name="email" type="email" required autoComplete="email" placeholder="you@example.com" className={field} />
         </label>
       </div>
+      <label className="mt-5 block text-sm font-medium text-foreground">
+        Subject
+        <span className="relative block">
+          <select
+            name="topic"
+            required
+            defaultValue=""
+            onChange={() => setTopicChosen(true)}
+            className={`${field} cursor-pointer appearance-none pr-10 ${topicChosen ? "" : "text-muted/70"}`}
+          >
+            <option value="" disabled>
+              Select a subject
+            </option>
+            {subjects.map((subject) => (
+              <option key={subject} value={subject} className="bg-background text-foreground">
+                {subject}
+              </option>
+            ))}
+          </select>
+          <ChevronDown className="pointer-events-none absolute top-1/2 right-4 mt-1 size-4 -translate-y-1/2 text-muted" aria-hidden="true" />
+        </span>
+      </label>
       <label className="mt-5 block text-sm font-medium text-foreground">
         Message
         <textarea name="message" required rows={5} placeholder="Hi Tagash, I’d like to talk about…" className={`${field} resize-y`} />
