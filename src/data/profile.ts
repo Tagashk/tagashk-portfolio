@@ -10,7 +10,7 @@ export const profile = {
   // Add your LinkedIn URL when you create one, e.g. "https://www.linkedin.com/in/...". The links appear automatically.
   linkedin: "",
   // Put your resume at public/resume.pdf, then set this to "/resume.pdf". The resume buttons stay hidden while it is "".
-  resume: "",
+  resume: "/tagash-kebena-resume.pdf",
   photo: "/tagash.jpg",
   status: "Available for opportunities",
   intro:
