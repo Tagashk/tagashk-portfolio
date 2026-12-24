@@ -7,8 +7,7 @@ export const profile = {
   location: "Beaverton, OR",
   email: "tagashkebena68@gmail.com",
   github: "https://github.com/Tagashk",
-  // Add your LinkedIn URL when you create one, e.g. "https://www.linkedin.com/in/...". The links appear automatically.
-  linkedin: "",
+  linkedin: "https://www.linkedin.com/in/tagash-kebena-004267458/",
   // Put your resume at public/resume.pdf, then set this to "/resume.pdf". The resume buttons stay hidden while it is "".
   resume: "/tagash-kebena-resume.pdf",
   photo: "/tagash.jpg",
