@@ -9,7 +9,7 @@ export const profile = {
   github: "https://github.com/Tagashk",
   linkedin: "https://www.linkedin.com/in/tagash-kebena-004267458/",
   // Put your resume at public/resume.pdf, then set this to "/resume.pdf". The resume buttons stay hidden while it is "".
-  resume: "/tagash-kebena-resume.pdf",
+  resume: "/tagash-kebena-cv.pdf",
   photo: "/tagash.jpg",
   status: "Available for opportunities",
   intro:
